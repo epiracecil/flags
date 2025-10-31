@@ -1,0 +1,86 @@
+body {
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.flag {
+  position: relative;
+  width: 360px;
+  height: 240px;
+  background-color: white;
+  border: 2px solid #000;
+}
+
+/* Salib besar di tengah */
+.cross-vertical {
+  position: absolute;
+  background-color: #d00c33;
+  width: 20%;
+  height: 100%;
+  left: 40%;
+  top: 0;
+}
+
+.cross-horizontal {
+  position: absolute;
+  background-color: #d00c33;
+  width: 100%;
+  height: 20%;
+  top: 40%;
+  left: 0;
+}
+
+/* Salib kecil di empat sudut */
+.small-cross {
+  position: absolute;
+  width: 12%;
+  height: 12%;
+  background: transparent;
+}
+
+.small-cross::before,
+.small-cross::after {
+  content: "";
+  position: absolute;
+  background-color: #d00c33;
+}
+
+/* batang vertikal */
+.small-cross::before {
+  width: 30%;
+  height: 100%;
+  left: 35%;
+}
+
+/* batang horizontal */
+.small-cross::after {
+  width: 100%;
+  height: 30%;
+  top: 35%;
+}
+
+/* Posisi keempat salib kecil */
+.top-left {
+  top: 10%;
+  left: 10%;
+}
+
+.top-right {
+  top: 10%;
+  right: 10%;
+}
+
+.bottom-left {
+  bottom: 10%;
+  left: 10%;
+}
+
+.bottom-right {
+  bottom: 10%;
+  right: 10%;
+}
